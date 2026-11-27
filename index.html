@@ -8,6 +8,7 @@
 
     <!-- SEO Meta tags -->
 
+
     <!-- favicon -->
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon/favicon-32x32.png">
@@ -25,13 +26,76 @@
     <script src="/js/index.js" defer></script>
 </head>
 <body>
-    <header>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="Naar boven">
+                <img src="img/NHL Stenden logo.png" alt="NHL Stenden Logo" class="logo-img">
+            </a>
 
+            <button class="nav-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="nav">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="nav" class="nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#Week 1">Week 1</a></li>
+                    <li><a href="#Week 2">Week 2</a></li>
+                    <li><a href="#Week 3">Week 3</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
+
     <main>
+        <section id="home" class="hero">
+            <div class="hero-grid"></div>
+            <div class="container hero-inner">
+                <h1>Wij zijn <span class="gradient-text">Martijn &amp; Dion</span>.<br>Wij breken in, zodat anderen veilig blijven.</h1>
+                <p class="hero-text">
+                    Een portfolio vol pentests, CTF's en security-onderzoek.
+                    Bekijk wat we gebouwd en gevonden hebben.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#Week 1" class="btn btn-primary">Bekijk projecten</a>
+                </div>
+                <div class="hero-terminal" aria-hidden="true">
+                    <span>$</span> sudo rm -rf / --no-preserve-root <span class="cursor"></span>
+                </div>
+            </div>
+        </section>
+
+        <section id="Week 1" class="section">
+            <div class="container"><h2>Week 1</h2></div>
+        </section>
+
+        <section id="Week 2" class="section">
+            <div class="container"><h2>Week 2</h2></div>
+        </section>
+
+        <section id="Week 3" class="section">
+            <div class="container"><h2>Week 3</h2></div>
+        </section>
     </main>
-    <footer>
-        <p>Template &copy; <span class="year"></span></p>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <img src="img/NHL Stenden logo.png" alt="NHL Stenden Logo" class="logo-img">
+                </a>
+                <p>Portfolio van Martijn Rodermond &amp; Dion Dogger.<br>Security &amp; Hacking.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Navigatie</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#Week 1">Week 1</a></li>
+                    <li><a href="#Week 2">Week 2</a></li>
+                    <li><a href="#Week 3">Week 3</a></li>
+                </ul>
+            </div>
     </footer>
 </body>
 </html>
