@@ -97,3 +97,12 @@
     .hero-buttons .btn { width: 100%; }
     .scroll-down { display: none; }
 }
+
+
+.mindmap {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-top: 2rem;
+    width: 75%;
+}
