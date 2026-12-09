@@ -19,7 +19,7 @@
         linear-gradient(var(--border) 1px, transparent 1px),
         linear-gradient(90deg, var(--border) 1px, transparent 1px);
     background-size: 56px 56px;
-    opacity: .25;
+    opacity: .4;
     mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%);
     -webkit-mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%);
 }
